@@ -15,7 +15,7 @@ export default function Footer() {
               </span>
             </Link>
             <p className="text-sm text-zinc-400 leading-relaxed max-w-xs">
-              Eksperci w budowie domów i kompleksowych wykończeniach wnętrz. Budujemy z pasją i precyzją, na długie lata.
+              Eksperci w zaawansowanych konstrukcjach budowlanych. Wznosimy budynki i opadamy na mocnych fundamentach, na długie lata.
             </p>
           </div>
 
@@ -38,12 +38,12 @@ export default function Footer() {
           </div>
 
           <div>
-            <h3 className="text-white font-semibold mb-6">Usługi Remontowe</h3>
+            <h3 className="text-white font-semibold mb-6">Nasze Specjalizacje</h3>
             <ul className="space-y-3">
-              <li className="text-sm text-zinc-400 cursor-default">Budowa Domów pod Klucz</li>
-              <li className="text-sm text-zinc-400 cursor-default">Wykończenia Wnętrz</li>
-              <li className="text-sm text-zinc-400 cursor-default">Remonty Łazienek</li>
-              <li className="text-sm text-zinc-400 cursor-default">Termomodernizacje</li>
+              <li className="text-sm text-zinc-400 cursor-default">Wznoszenie Budynków</li>
+              <li className="text-sm text-zinc-400 cursor-default">Elewacje i Ocieplenia</li>
+              <li className="text-sm text-zinc-400 cursor-default">Budowa Murów Oporowych</li>
+              <li className="text-sm text-zinc-400 cursor-default">Prace Żelbetowe</li>
             </ul>
           </div>
 

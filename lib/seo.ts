@@ -3,7 +3,7 @@ export function generateLocalBusinessSchema() {
     "@context": "https://schema.org",
     "@type": "ConstructionCompany",
     "name": "M.K.W. HOME",
-    "image": "https://mkwhome.pl/logo.png",
+    "image": "https://mkwhome.pl/image.webp",
     "@id": "https://mkwhome.pl",
     "url": "https://mkwhome.pl",
     "telephone": "+48000000000",
@@ -14,8 +14,19 @@ export function generateLocalBusinessSchema() {
       "postalCode": "30-001",
       "addressCountry": "PL"
     },
-    "priceRange": "$$",
-    "description": "Profesjonalna firma budowlana i usługi remontowe. M.K.W. HOME specjalizuje się w wykończeniach wnętrz i budowie domów.",
+    "priceRange": "$$$",
+    "description": "Firma budowlana specjalizująca się w ciężkim budownictwie: wznoszeniu budynków (domy i budynki usługiowe), wykonywaniu elewacji i ociepleń oraz budowie murów oporowych.",
+    "knowsAbout": [
+      "Wznoszenie budynków",
+      "Budowa domów jednorodzinnych",
+      "Budowa budynków usługowych",
+      "Elewacje budynków",
+      "Ocieplenia budynków",
+      "Termomodernizacja",
+      "Budowa murów oporowych",
+      "Prace żelbetowe",
+      "Niwelacja terenu"
+    ],
     "openingHoursSpecification": {
       "@type": "OpeningHoursSpecification",
       "dayOfWeek": [

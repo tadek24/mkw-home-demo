@@ -6,12 +6,12 @@ import { Maximize2, X } from "lucide-react";
 
 // Placeholder images for construction
 const projects = [
-  { id: 1, src: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=2670", title: "Rezydencja pod Lasem", category: "Budowa Domu" },
-  { id: 2, src: "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&q=80&w=2370", title: "Apartament Modern", category: "Wykończenie Wnętrz" },
-  { id: 3, src: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&q=80&w=2670", title: "Willa Klasyczna", category: "Budowa Domu" },
-  { id: 4, src: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&q=80&w=2670", title: "Łazienka Spa", category: "Remont" },
-  { id: 5, src: "https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&q=80&w=2670", title: "Salon Open Space", category: "Wykończenie Wnętrz" },
-  { id: 6, src: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=80&w=2662", title: "Elewacja Drewniana", category: "Remont Elewacji" },
+  { id: 1, src: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=2670", title: "Rezydencja pod Lasem", category: "Wznoszenie Budynku" },
+  { id: 2, src: "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&q=80&w=2370", title: "Apartament Modern", category: "Wznoszenie Budynku" },
+  { id: 3, src: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&q=80&w=2670", title: "Willa Klasyczna", category: "Wznoszenie Budynku" },
+  { id: 4, src: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&q=80&w=2670", title: "Mur Oporowy Żelbetowy", category: "Mur Oporowy" },
+  { id: 5, src: "https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&q=80&w=2670", title: "Budynek Usługowy", category: "Wznoszenie Budynków" },
+  { id: 6, src: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=80&w=2662", title: "Elewacja Drewniana", category: "Elewacje i Ocieplenia" },
 ];
 
 export default function GalleryPage() {

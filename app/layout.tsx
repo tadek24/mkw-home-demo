@@ -18,13 +18,13 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: {
     template: "%s | M.K.W. HOME",
-    default: "M.K.W. HOME - Profesjonalna Firma Budowlana",
+    default: "M.K.W. HOME - Wznoszenie Budynków, Elewacje, Mury Oporowe",
   },
-  description: "Eksperci w budowie domów i wykończeniach wnętrz. Świadczymy kompleksowe usługi remontowe z użyciem materiałów najwyższej jakości.",
-  keywords: ["firma budowlana", "usługi remontowe", "budowa domów", "wykończenia wnętrz", "Kraków"],
+  description: "Eksperci w budownictwie ciężkim. Specjalizujemy się we wznoszeniu budynków (domy jednorodzinne, budynki usługowe), elewacjach i ociepleniach oraz budowie murów oporowych.",
+  keywords: ["wznoszenie budynków", "elewacje", "ocieplenia budynków", "mury oporowe", "budowa domów jednorodzinnych", "budynki usługowe", "Kraków"],
   openGraph: {
-    title: "M.K.W. HOME - Profesjonalna Firma Budowlana",
-    description: "Eksperci w budowie domów i wykończeniach wnętrz.",
+    title: "M.K.W. HOME - Profesjonalne Usługi Budowlane",
+    description: "Eksperci we wznoszeniu budynków, elewacjach i budowie murów oporowych.",
     url: "https://mkwhome.pl",
     siteName: "M.K.W. HOME",
     locale: "pl_PL",

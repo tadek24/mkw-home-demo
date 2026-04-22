@@ -32,7 +32,7 @@ export default function AboutPage() {
               {
                 icon: Trophy,
                 title: "Doświadczenie",
-                desc: "Setki zrealizowanych projektów budowlanych i remontowych."
+                desc: "Setki zrealizowanych projektów w obszarze ciężkich konstrukcji budowlanych."
               },
               {
                 icon: ShieldCheck,
